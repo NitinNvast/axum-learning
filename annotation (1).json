@@ -1,0 +1,158 @@
+{
+  "annotations": [
+    {
+      "imagefile_name": "BGA.png",
+      "index_file": -1,
+      "scale": 1.0,
+      "ann_type": 0,
+      "left": 11,
+      "top": 11,
+      "width": 12,
+      "height": 12,
+      "category": 1
+    },
+    {
+      "imagefile_name": "BGA.png",
+      "index_file": -1,
+      "scale": 1.0,
+      "ann_type": 0,
+      "left": 44,
+      "top": 39,
+      "width": 12,
+      "height": 12,
+      "category": 1
+    },
+    {
+      "imagefile_name": "BGA.png",
+      "index_file": -1,
+      "scale": 1.0,
+      "ann_type": 0,
+      "left": 161,
+      "top": 26,
+      "width": 12,
+      "height": 12,
+      "category": 1
+    },
+    {
+      "imagefile_name": "BGA.png",
+      "index_file": -1,
+      "scale": 1.0,
+      "ann_type": 0,
+      "left": 364,
+      "top": 110,
+      "width": 12,
+      "height": 12,
+      "category": 1
+    },
+    {
+      "imagefile_name": "BGA.png",
+      "index_file": -1,
+      "scale": 1.0,
+      "ann_type": 0,
+      "left": 431,
+      "top": 235,
+      "width": 12,
+      "height": 12,
+      "category": 1
+    },
+    {
+      "imagefile_name": "BGA.png",
+      "index_file": -1,
+      "scale": 1.0,
+      "ann_type": 0,
+      "left": 45,
+      "top": 11,
+      "width": 12,
+      "height": 12,
+      "category": 1
+  },
+  {
+    "imagefile_name": "BGA.png",
+    "index_file": -1,
+    "scale": 1.0,
+    "ann_type": 0,
+    "left": 77,
+    "top": 164,
+    "width": 12,
+    "height": 12,
+    "category": 1
+},
+{
+  "imagefile_name": "BGA.png",
+  "index_file": -1,
+  "scale": 1.0,
+  "ann_type": 0,
+  "left": 211,
+  "top": 331,
+  "width": 12,
+  "height": 12,
+  "category": 1
+},
+{
+  "imagefile_name": "BGA.png",
+  "index_file": -1,
+  "scale": 1.0,
+  "ann_type": 0,
+  "left": 11,
+  "top": 39,
+  "width": 12,
+  "height": 12,
+  "category": 1
+},
+{
+  "imagefile_name": "BGA.png",
+  "index_file": -1,
+  "scale": 1.0,
+  "ann_type": 0,
+  "left": 11,
+  "top": 179,
+  "width": 12,
+  "height": 12,
+  "category": 1
+},
+{
+  "imagefile_name": "BGA.png",
+  "index_file": -1,
+  "scale": 1.0,
+  "ann_type": 0,
+  "left": 11,
+  "top": 193,
+  "width": 12,
+  "height": 12,
+  "category": 1
+},
+{
+  "imagefile_name": "BGA.png",
+  "index_file": -1,
+  "scale": 1.0,
+  "ann_type": 0,
+  "left": 11,
+  "top": 207,
+  "width": 12,
+  "height": 12,
+  "category": 1
+},
+{
+  "imagefile_name": "BGA.png",
+  "index_file": -1,
+  "scale": 1.0,
+  "ann_type": 0,
+  "left": 42,
+  "top": 40,
+  "width": 12,
+  "height": 12,
+  "category": 0
+},
+{
+  "imagefile_name": "BGA.png",
+  "index_file": -1,
+  "scale": 1.0,
+  "ann_type": 0,
+  "left": 42,
+  "top": 40,
+  "width": 12,
+  "height": 12,
+  "category": 0
+}
+  ]
+}

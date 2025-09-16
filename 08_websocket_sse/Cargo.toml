@@ -1,0 +1,11 @@
+[package]
+name = "websocket_sse"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum.workspace = true
+tokio.workspace = true
+futures = "0.3"
+hyper = "1.7.0"
+async-stream = "0.3"

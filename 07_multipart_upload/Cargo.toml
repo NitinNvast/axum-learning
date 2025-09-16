@@ -1,0 +1,11 @@
+[package]
+name = "multipart_upload"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = "0.7"
+tokio.workspace = true
+tokio-util = "0.7"
+bytes = "1.4"
+axum-extra = { version = "0.9", features = ["multipart"] }
